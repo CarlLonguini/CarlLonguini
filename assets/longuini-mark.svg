@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Monograma CL, Carlos Longuini</title>
+  <rect width="256" height="256" fill="#151225"/>
+  <path d="M128 22 217 73.5v109L128 234l-89-51.5v-109Z" fill="none" stroke="#AF9CF5" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M120 81H91l-32 29v36l32 29h29v-18H98l-20-19v-20l20-19h22Z" fill="#FAF7FF"/>
+  <path d="M133 81h19v76h43v18h-62Z" fill="#C7B3FF"/>
+  <path d="M176 81h19v19h-19Z" fill="#EF84C2"/>
+</svg>
